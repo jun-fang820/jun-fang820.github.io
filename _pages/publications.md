@@ -169,7 +169,7 @@ Zexun Jiang, Cong Zha, **Yun Fang**, Hao Yin
 
 Yanuo Zhou<sup>*</sup>, **Jun Fang**<sup>*</sup>, Yuntao Wang, Yi Wang, Xiaoyu Xie, Yuanchun Shi
 
-[**arXiv**](https://arxiv.org/abs/2604.08114)
+[**arXiv**](https://arxiv.org/abs/2604.08114) [**Video**]({{ '/video/storyecho/storyecho-video.mp4' | relative_url }})
 
 </div>
 </div>

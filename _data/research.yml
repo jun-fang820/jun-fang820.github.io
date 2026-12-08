@@ -70,6 +70,10 @@
       links:
         - label: arXiv
           url: https://arxiv.org/abs/2604.08114
+        - label: Video
+          url: /video/storyecho/storyecho-video.mp4
+          viewer: video
+          poster: /images/storyecho-home.webp
 - id: well-being
   aliases: [reflection-and-well-being]
   title: Everyday Well-Being

@@ -97,7 +97,7 @@ redirect_from:
             <span>{{ paper.status | escape }}</span>
             {% endif %}
             {% for link in paper.links %}
-            <a href="{{ link.url | relative_url | escape }}" aria-label="{{ link.label | escape }}: {{ paper.title | escape }}"{% if link.viewer == 'video' %} data-research-preview="video" data-preview-poster="{{ link.poster | relative_url | escape }}" data-preview-captions="{{ link.captions | relative_url | escape }}"{% endif %}>{{ link.label | escape }}</a>
+            <a href="{{ link.url | relative_url | escape }}" aria-label="{{ link.label | escape }}: {{ paper.title | escape }}"{% if link.viewer == 'video' %} data-research-preview="video"{% if link.poster %} data-preview-poster="{{ link.poster | relative_url | escape }}"{% endif %}{% if link.captions %} data-preview-captions="{{ link.captions | relative_url | escape }}"{% endif %}{% endif %}>{{ link.label | escape }}</a>
             {% endfor %}
           </div>
         </div>
