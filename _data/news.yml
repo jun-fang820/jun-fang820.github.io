@@ -1,3 +1,6 @@
+- date: "2026-12"
+  text: >-
+    Our research paper, [StoryEcho: A Narrative Mirroring Loop Generative Storytelling System for Picky-Eating Intervention](https://arxiv.org/abs/2604.08114), has been accepted to [CHI'27](https://chi2027.acm.org/).
 - date: "2026-10"
   text: >-
     Honored to be supported by **China Association for Science and Technology's Young Elite Scientists Sponsorship Program** (Doctoral Student Special Project)!
@@ -6,7 +9,7 @@
     Our research paper, [Earinter: A Closed-Loop System for Eating Pace Regulation with Just-in-Time Intervention Using Commodity Earbuds](https://dl.acm.org/doi/10.1145/3831629), has been accepted by [IMWUT'26](https://dl.acm.org/journal/imwut).
 - date: "2026-01"
   text: >-
-    Our dataset paper, Capturing Chewing and Swallowing with Earables: A Multimodal Dataset Across Contexts, has been accepted by [CHI'26 Workshop](https://everydaywearableforhealth.github.io/).
+    Our dataset paper, [Capturing Chewing and Swallowing with Earables: A Multimodal Dataset Across Contexts](/files/chi26-chew-swallow.pdf), has been accepted by [CHI'26 Workshop](https://everydaywearableforhealth.github.io/).
 - date: "2025-08"
   text: >-
     Our survey paper, [A Review of Behavioral Closed-Loop Paradigm from Sensing to Intervention for Ingestion Health](https://dl.acm.org/doi/10.1145/3770668), has been accepted by [IMWUT'25](https://dl.acm.org/journal/imwut).

@@ -1,7 +1,7 @@
 ---
 permalink: /publications/
 title: "Publications"
-excerpt: "Published papers, preprints, and research videos by Jun Fang."
+excerpt: "Published and accepted papers, preprints, and research videos by Jun Fang."
 author_profile: false
 body_class: publications-page
 ---
@@ -10,12 +10,42 @@ body_class: publications-page
   <h1>Publications</h1>
   <p class="pub-note">* indicates Equal Contribution</p>
   <nav class="publications-index" aria-label="Publication sections">
-    <a href="#published-papers">Published Papers</a>
+    <a href="#published-papers">Published &amp; Accepted Papers</a>
     <a href="#preprints">Preprints</a>
   </nav>
 </header>
 
-## Published Papers
+## Published & Accepted Papers {#published-papers}
+
+<div class="paper-box">
+{% include paper-figure.html class_name="paper-figure" src="/images/storyecho.png" preview="/images/storyecho-home.webp" label="StoryEcho" %}
+<div class="paper-box-text" markdown="1">
+
+<p class="pub-venue">CHI 2027</p>
+
+### StoryEcho: A Narrative Mirroring Loop Generative Storytelling System for Picky-Eating Intervention
+
+Yanuo Zhou<sup>*</sup>, **Jun Fang**<sup>*</sup>, Yuntao Wang, Yi Wang, Xiaoyu Xie, Kaixin Ji, Yuanchun Shi
+
+[**arXiv**](https://arxiv.org/abs/2604.08114) [**Video**]({{ '/video/storyecho/storyecho-video.mp4' | relative_url }})
+
+</div>
+</div>
+
+<div class="paper-box">
+{% include paper-figure.html class_name="paper-figure" src="/images/speaksoftly.png" preview="/images/speaksoftly-home.webp" label="SpeakSoftly" %}
+<div class="paper-box-text" markdown="1">
+
+<p class="pub-venue">CHI 2027</p>
+
+### SpeakSoftly: Scaffolding Nonviolent Communication in Intimate Relationships through LLM-Powered Just-In-Time Interventions
+
+Ka I Chan, Hongbo Lan, **Jun Fang**, Yuntao Wang, Yuanchun Shi
+
+[**arXiv**](https://arxiv.org/abs/2604.05382)
+
+</div>
+</div>
 
 
 <div class="paper-box">
@@ -46,7 +76,9 @@ body_class: publications-page
 
 **Workshop: Everyday Wearable for Personalized Health and Well-Being**
 
-**Paper and datasets will be released later.**
+[**Paper**]({{ '/files/chi26-chew-swallow.pdf' | relative_url }})
+
+**The dataset will be released later.**
 
 </div>
 </div>
@@ -160,35 +192,6 @@ Zexun Jiang, Cong Zha, **Yun Fang**, Hao Yin
 
 </div>
 </div>
-
-<div class="paper-box">
-{% include paper-figure.html class_name="paper-figure" src="/images/storyecho.png" preview="/images/storyecho-home.webp" label="StoryEcho" %}
-<div class="paper-box-text" markdown="1">
-
-### StoryEcho: A Generative Child-as-Actor Storytelling System for Picky-Eating Intervention
-
-Yanuo Zhou<sup>*</sup>, **Jun Fang**<sup>*</sup>, Yuntao Wang, Yi Wang, Xiaoyu Xie, Yuanchun Shi
-
-[**arXiv**](https://arxiv.org/abs/2604.08114) [**Video**]({{ '/video/storyecho/storyecho-video.mp4' | relative_url }})
-
-</div>
-</div>
-
-
-<div class="paper-box">
-{% include paper-figure.html class_name="paper-figure" src="/images/speaksoftly.png" preview="/images/speaksoftly-home.webp" label="SpeakSoftly" %}
-<div class="paper-box-text" markdown="1">
-
-### SpeakSoftly: Scaffolding Nonviolent Communication in Intimate Relationships through LLM-Powered Just-In-Time Interventions
-
-Ka I Chan, Hongbo Lan, **Jun Fang**, Yuntao Wang, Yuanchun Shi
-
-[**arXiv**](https://arxiv.org/abs/2604.05382)
-
-</div>
-</div>
-
-
 
 <div class="paper-box">
 {% include paper-figure.html class_name="paper-figure" src="/images/FSMLP.png" label="FSMLP" %}

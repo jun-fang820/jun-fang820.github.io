@@ -59,9 +59,9 @@
           url: https://arxiv.org/abs/2611.02983
     - name: StoryEcho
       title: >-
-        StoryEcho: A Generative Child-as-Actor Storytelling System for Picky-Eating Intervention
+        StoryEcho: A Narrative Mirroring Loop Generative Storytelling System for Picky-Eating Intervention
       summary: Personalized stories that respond to how children explore foods during real meals.
-      status: Preprint
+      venue: CHI 2027
       demo: story-echo
       image:
         src: /images/storyecho.png
