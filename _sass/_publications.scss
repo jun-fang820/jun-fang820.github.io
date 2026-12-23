@@ -71,6 +71,17 @@
       text-transform: uppercase;
     }
 
+    a.paper-award {
+      color: #80541c;
+      font-weight: 600;
+      text-decoration: none;
+
+      &:hover,
+      &:focus-visible {
+        text-decoration: underline;
+      }
+    }
+
     p:last-child {
       margin-bottom: 0;
     }

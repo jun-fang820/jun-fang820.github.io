@@ -100,6 +100,22 @@ Borislav Pavlov<sup>*</sup>, Jiajin Li<sup>*</sup>, **Jun Fang**, Yuntao Wang, Y
 </div>
 </div>
 
+<div class="paper-box">
+{% include paper-figure.html class_name="paper-figure" src="/images/biteflow.png" preview="/images/biteflow-home.webp" label="BiteFlow" alt="BiteFlow bite detection pipeline, meal dashboard, and wrist-mounted camera assembly" %}
+<div class="paper-box-text" markdown="1">
+
+<p class="pub-venue">UbiComp / ISWC 2026 Student Challenge</p>
+
+### BiteFlow: Integrating Bite Detection into Every Second
+
+Chengwen Zhang, Yukun Wang, Hanyu Zhang, Jianyang Wang, **Jun Fang**, Yuntao Wang, Chun Yu
+
+<a class="paper-award" href="https://www.ubicomp.org/ubicomp-iswc-2026/awards-all/"><i class="fas fa-trophy" aria-hidden="true"></i> People's Choice Student Challenge Award</a>
+
+[**Paper**](https://dl.acm.org/doi/10.1145/3798063.3837316)
+
+</div>
+</div>
 
 <div class="paper-box">
 {% include paper-figure.html class_name="paper-figure" src="/images/Behavior_survey.jpg" preview="/images/behavior-survey-home.webp" label="Behavioral Closed-Loop Paradigm review" %}
